@@ -30,12 +30,15 @@ border-radius: 6px;
 border: 0;
 background: #0b74da; 34 color: #fff;
 cursor: pointer;
-ul (
+}
+
+ul {
 list-style: none;
-Boctoing 21 Ano D'Mariti
 padding: 0;
-margin: 0; } 11 (
-Historia-2 AM
-Matematica 2 A D Man
-padding: 8px 10px;
-border-bottom: 1px solid #eee;
+margin: 0;
+}
+ 
+li {
+    padding: 8px 10px;
+    border-bottom: 1px solid #eee;
+}
